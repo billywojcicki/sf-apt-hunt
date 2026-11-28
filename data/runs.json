@@ -1,6 +1,46 @@
 [
  {
   "approx": false,
+  "at": "2026-11-28T16:55:55Z",
+  "goneCount": 0,
+  "newCount": 1,
+  "sources": [
+   {
+    "d": "8 searches (498 posts, 39 new since yesterday), 4 read in full; no block. Skipped a 500 ft\u00b2 North Beach 1BR (Dec 21) as too small and a $3,576 Union St condo that looks like a scam.",
+    "n": "Craigslist",
+    "st": "ok"
+   },
+   {
+    "d": "No passed or gone listing came back.",
+    "n": "Comeback check",
+    "st": "ok"
+   },
+   {
+    "d": "#719 unchanged at $5,155; #113 gone.",
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "ok"
+   },
+   {
+    "d": "Chorus #0739 and Strata #614 gone; Brady and Venue unchanged.",
+    "n": "The Brady, Chorus, Strata, Venue (SightMap)",
+    "st": "ok"
+   },
+   {
+    "d": "#00M-119 $5,990; #00L-107 $4,980.",
+    "n": "Avalon at Mission Bay",
+    "st": "ok"
+   },
+   {
+    "d": "No change.",
+    "n": "MB360 (Essex)",
+    "st": "ok"
+   }
+  ],
+  "summary": "Quiet day. New: a top-floor 2BR with an included garage space at 2735 Hyde St near Bay ($3,995, about 1,100 ft\u00b2, no date; low price, so verify in person). Chorus #0739 (Dec 15, $4,969) is off the list, so Chorus's best fit is now #0828 for Dec 27. Channel #113 and Strata #614 also came off. Avalon #00M-119 is $5,990.",
+  "title": "Manual refresh"
+ },
+ {
+  "approx": false,
   "at": "2026-11-27T23:13:26Z",
   "goneCount": 2,
   "newCount": 1,
