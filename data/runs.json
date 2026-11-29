@@ -1,38 +1,78 @@
 [
  {
   "approx": false,
-  "at": "2026-11-29T03:16:39Z",
-  "title": "Manual refresh (light)",
+  "at": "2026-11-29T17:57:07Z",
+  "goneCount": 4,
   "newCount": 1,
-  "goneCount": 0,
-  "summary": "Second check today, kept light (3 Craigslist searches). New: an 880 ft\u00b2 Edgewater 1BR at 355 Berry St in Mission Bay for $4,670 with W/D in unit (no date yet). Mission Bay watchlist unchanged since this morning.",
   "sources": [
    {
+    "d": "8 searches (515 posts, 116 new, half of them out-of-state spam), 9 read in full, 6 rechecks; no block. Skipped a $3,595 Marina 2BR at 1568 Union that copies another agency's listing text (likely scam).",
     "n": "Craigslist",
-    "st": "ok",
-    "d": "3 searches (502 posts, 70 new since this morning, nearly all reposts or managed-building ads), 2 read in full; no block."
+    "st": "ok"
    },
    {
+    "d": "No passed or gone listing came back. 736 San Jose and 491 Gates reposted with the same dates.",
+    "n": "Comeback check",
+    "st": "ok"
+   },
+   {
+    "d": "#719 unchanged at $5,155.",
     "n": "Channel Mission Bay (Apartments.com)",
-    "st": "ok",
-    "d": "#719 unchanged at $5,155."
+    "st": "ok"
    },
    {
+    "d": "Venue adds #602 1BR 876 ft\u00b2 from Jan 4; Brady #A-625 $5,358.",
     "n": "The Brady, Chorus, Strata, Venue (SightMap)",
-    "st": "ok",
-    "d": "No change to in-window units."
+    "st": "ok"
    },
    {
+    "d": "2BR #00M-119 gone; new 1BR #00H-415 $4,705 Jan 14.",
     "n": "Avalon at Mission Bay",
-    "st": "skipped",
-    "d": "Checked earlier today."
+    "st": "ok"
    },
    {
+    "d": "#1-416 off the in-window list; 2BRs #1-337 and #2-247 unchanged.",
     "n": "MB360 (Essex)",
-    "st": "skipped",
-    "d": "Checked earlier today."
+    "st": "ok"
    }
-  ]
+  ],
+  "summary": "New: 160 Newman St in Bernal Heights, a 2017-built split-level 2BR/1.5BA house with W/D, parking and a garden ($5,590, no date; open houses Sun to Tue). Gone: 636 Lyon #A (NoPa 2BR, Dec 16), Avalon #00M-119 (2BR, Dec 21), the Edgewater 1BR post and Jordan Ave. Avalon adds a 1BR #00H-415 ($4,705, Jan 14) and Venue a 1BR #602 (876 ft\u00b2, $5,821, Jan 4).",
+  "title": "Manual refresh"
+ },
+ {
+  "approx": false,
+  "at": "2026-11-29T03:16:39Z",
+  "goneCount": 0,
+  "newCount": 1,
+  "sources": [
+   {
+    "d": "3 searches (502 posts, 70 new since this morning, nearly all reposts or managed-building ads), 2 read in full; no block.",
+    "n": "Craigslist",
+    "st": "ok"
+   },
+   {
+    "d": "#719 unchanged at $5,155.",
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "ok"
+   },
+   {
+    "d": "No change to in-window units.",
+    "n": "The Brady, Chorus, Strata, Venue (SightMap)",
+    "st": "ok"
+   },
+   {
+    "d": "Checked earlier today.",
+    "n": "Avalon at Mission Bay",
+    "st": "skipped"
+   },
+   {
+    "d": "Checked earlier today.",
+    "n": "MB360 (Essex)",
+    "st": "skipped"
+   }
+  ],
+  "summary": "Second check today, kept light (3 Craigslist searches). New: an 880 ft\u00b2 Edgewater 1BR at 355 Berry St in Mission Bay for $4,670 with W/D in unit (no date yet). Mission Bay watchlist unchanged since this morning.",
+  "title": "Manual refresh (light)"
  },
  {
   "approx": false,
