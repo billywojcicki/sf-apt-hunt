@@ -2782,7 +2782,7 @@
    "verify"
   ],
   "firstSeen": "2026-10-10",
-  "gone": false,
+  "gone": true,
   "h": "South Beach",
   "l": "unit",
   "lastSeen": "2026-11-29",
@@ -2797,6 +2797,7 @@
   "src": "Building site (watchlist)",
   "t": 3,
   "u": "https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-at-mission-bay/apartment/CA067-CA084-00L-504?furnished=false&moveInDate=12%2F15%2F2026&leaseTerm=12",
+  "updNote": "Dropped from the watchlist Nov 29 at your request",
   "id": "avalon-mission-bay-255-king-306"
  },
  {
@@ -3403,7 +3404,7 @@
    "verify"
   ],
   "firstSeen": "2026-10-11",
-  "gone": false,
+  "gone": true,
   "h": "Mission Bay",
   "l": "unit",
   "lastSeen": "2026-11-29",
@@ -3418,6 +3419,7 @@
   "src": "Building site (watchlist)",
   "t": 3,
   "u": "https://www.essexapartmenthomes.com/apartments/san-francisco/mb360/floor-plans-and-pricing",
+  "updNote": "Dropped from the watchlist Nov 29 at your request",
   "id": "mb360-1200-4th-st"
  },
  {
@@ -3957,7 +3959,7 @@
    "verify"
   ],
   "firstSeen": "2026-11-22",
-  "gone": false,
+  "gone": true,
   "h": "Mission Bay",
   "l": "?",
   "lastSeen": "2026-11-29",
@@ -3972,6 +3974,7 @@
   "src": "Building site (watchlist)",
   "t": 3,
   "u": "https://sightmap.com/embed/910pd5yyw2z",
+  "updNote": "Dropped from the watchlist Nov 29 at your request",
   "id": "venue-1155-4th-st-611"
  }
 ]
