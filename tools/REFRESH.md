@@ -15,6 +15,7 @@ Database collections:
 | `listings` | One doc per listing. Fields below. |
 | `status` | One doc per listing the user tracks: `want`, `sent`, `pass`, `sentOn`, `passOn`, `notes[{d,t}]`. Only the user changes these (through chat). Never edit them during a refresh. |
 | `runs` | One doc per refresh: `at` (ISO UTC), `approx` (false), `title`, `summary`, `newCount`, `goneCount`, `sources[{n, st, d}]` where `st` is ok, partial, blocked, failed or skipped. |
+| `templates` | Saved message drafts. `inquiry-email` is the user's base inquiry to adapt for new listings. Private; never copy it into this repo. |
 | `meta/run` | `lastRun`, `summary` (legacy, keep updating). |
 
 Listing fields: `a` address or title, `h` neighborhood label, `t` tier (1 top, 2 also good or farther out, 3 SoMa/Rincon/South Beach/Mission Bay), `bd`, `ba`, `sf` (number or null), `r` rent (number or null), `l` laundry (`unit`, `bldg`, `?`), `p` parking text, `pk` boolean, `av` availability as the listing says it, `ad` ISO move-in date (`""` if unknown; "now" means today), `src`, `u` URL, `n` short note in plain sentences, `f` flags (`verify`, `edge`), `img` photo URL, `lat`, `lng`, `mh` map neighborhood, `posted`, `updated` (ISO dates when the source shows them), `updNote`, `firstSeen`, `lastSeen`, `gone`, `back` (`{on, was, why}` when a passed or taken-down listing returns; see step 3).
