@@ -1,6 +1,36 @@
 [
  {
   "approx": false,
+  "at": "2026-11-30T13:16:40Z",
+  "title": "Manual refresh",
+  "newCount": 0,
+  "goneCount": 1,
+  "summary": "Nothing new in your window. 160 Newman St (Bernal 2BR house) came down after one day. Near misses starting Dec 1: a top-floor 2BR at 2790 Pine ($5,700, heat and water included) and a 2BR plus office with W/D at 571 Filbert in North Beach ($5,650). Mission Bay watchlist unchanged; Channel #521 is gone.",
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (534 posts, 105 new, many out-of-state spam), 8 read in full, 4 rechecks; no block. Skipped RentSFNow 1BRs under 600 ft\u00b2 and a $4,000 Nob Hill 2BR/2BA post with only a \"Happy5\" contact."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "No passed or gone listing came back."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "ok",
+    "d": "#719 unchanged at $5,155; #521 gone."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "No change."
+   }
+  ]
+ },
+ {
+  "approx": false,
   "at": "2026-11-29T17:57:07Z",
   "goneCount": 4,
   "newCount": 1,

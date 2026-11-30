@@ -315,17 +315,17 @@
   "want": false
  },
  "potrero-tri-level-loft": {
-  "want": false,
-  "sent": true,
-  "sentOn": "2026-11-29",
-  "pass": false,
-  "passOn": "",
   "notes": [
    {
     "d": "2026-11-29",
     "t": "Sent inquiry via Craigslist reply. Asked: address, availability, parking, AC, utilities/deposit, photos/floor plan, window direction, daytime noise. Earliest tour Dec 7."
    }
-  ]
+  ],
+  "pass": false,
+  "passOn": "",
+  "sent": true,
+  "sentOn": "2026-11-29",
+  "want": false
  },
  "powell-st-near-bay-top-floor": {
   "notes": [
