@@ -1,6 +1,36 @@
 [
  {
   "approx": false,
+  "at": "2026-12-01T18:34:02Z",
+  "title": "Manual refresh",
+  "newCount": 5,
+  "goneCount": 10,
+  "summary": "Big turnover after the holiday. New in your window: a quiet 2nd-floor Cow Hollow flat at Filbert and Gough (2BR plus a flex room, 1,050 ft\u00b2, W/D, $5,950, Dec 20). New with no date: 1 Charlton Ct (2BR/2BA, 1,300 ft\u00b2, $6,000), a 2BR/2BA condo at The Potrero ($5,590), a top-floor 920 ft\u00b2 water-view 1BR at NorthPoint Vistas ($5,200) and a remodeled 2BR at 2085 Hayes ($5,895). Gone: Bellaire Tower, 377 Laidley, 491 Gates, 736 San Jose, 3014 Clay, the Marina 1BR off Chestnut, 610 Clipper, 2171 Pacific, 2718 Sutter and 175 Bluxome.",
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (474 posts, 160 new), 14 read in full, 13 rechecks; no block. Near misses starting before Dec 15: 472 Clipper (Noe 2BR, W/D, view, $5,950, Dec 5), 1365 Scott (2BR/1.5BA condo, ~1,050 ft\u00b2, parking, $5,700, Dec 9), 1750 Golden Gate #14 (2BR, W/D, $5,895, Dec 4)."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "No passed or gone listing came back. 845 California reposted."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "ok",
+    "d": "#719 unchanged at $5,155."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "No change."
+   }
+  ]
+ },
+ {
+  "approx": false,
   "at": "2026-11-30T13:16:40Z",
   "title": "Manual refresh",
   "newCount": 0,
