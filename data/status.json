@@ -116,6 +116,19 @@
   "sentOn": "",
   "want": false
  },
+ "2085-hayes-st-8": {
+  "notes": [
+   {
+    "d": "2026-12-01",
+    "t": "Sent tour request email to Andrew Bryson. Asked: availability, sq ft, AC, utilities/deposit, laundry setup, photos/floor plan, window direction and front/back unit, daytime noise. Earliest tour Dec 7."
+   }
+  ],
+  "pass": false,
+  "passOn": "",
+  "sent": true,
+  "sentOn": "2026-12-01",
+  "want": false
+ },
  "2326-taylor-st": {
   "notes": [
    {
@@ -280,6 +293,19 @@
   "sentOn": "2026-10-10",
   "want": false
  },
+ "filbert-near-gough-cow-hollow-flat": {
+  "notes": [
+   {
+    "d": "2026-12-01",
+    "t": "Texted Steven. Asked: Dec 20 start flexibility toward Jan 1, AC, utilities/deposit, photos/video/floor plan, window direction. Earliest tour Dec 7."
+   }
+  ],
+  "pass": false,
+  "passOn": "",
+  "sent": true,
+  "sentOn": "2026-12-01",
+  "want": false
+ },
  "mission-bay-by-windsor-360-berry-st": {
   "notes": [],
   "pass": true,
@@ -351,6 +377,19 @@
   "passOn": "2026-10-11",
   "sent": false,
   "sentOn": "",
+  "want": false
+ },
+ "the-potrero-north-building-2ba": {
+  "notes": [
+   {
+    "d": "2026-12-01",
+    "t": "Sent tour request via Craigslist reply. Asked: availability, unfurnished option, sq ft and floor, garage spot cost, utilities/deposit/HOA or move-in fees, photos/floor plan, window direction, daytime noise. Earliest tour Dec 7."
+   }
+  ],
+  "pass": false,
+  "passOn": "",
+  "sent": true,
+  "sentOn": "2026-12-01",
   "want": false
  }
 }
