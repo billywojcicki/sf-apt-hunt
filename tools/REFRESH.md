@@ -24,7 +24,7 @@ Write only facts seen on the page. No em dashes, no emojis.
 
 ## Criteria
 
-- Move-in Dec 15, 2026 to Feb 1, 2027 is the window. Record listings with no date too (the page groups them). Skip anything clearly starting before Dec 15 unless it's a watchlist building.
+- Move-in: as of Dec 2 the user will move in ASAP for a great place; Jan 1 is still ideal. Record listings available now or any date through Feb 1, 2027, plus listings with no date (the page groups them). Don't skip early starts anymore; note in the listing how far the start is from Jan 1.
 - 1BR or bigger (2BR is a bonus), 600+ sq ft, laundry in unit or building, rent up to $6,000.
 - Included areas: North Beach, Telegraph Hill, Russian Hill, Marina, Cow Hollow, Pacific Heights, Lower Pac Heights, Nob Hill north of Bush, Hayes Valley west of Gough, NoPa, Alamo Square, Japantown, Presidio Heights, Laurel Heights, Lower Haight, Cole Valley, Duboce Triangle, Castro, Noe Valley, Dolores Heights, Mission west of Valencia, Potrero Hill, Dogpatch, Inner Richmond, Inner Sunset, Bernal Heights, Glen Park, and (lower priority) SoMa south of Folsom, Rincon Hill, South Beach, Mission Bay.
 - Excluded: Tenderloin, Civic Center, Mid-Market, 6th St, Tendernob (south of Bush, east of Larkin), Hayes Valley east of Gough, 16th St and 24th St BART plazas, Mission St corridor, Union Square, FiDi, Chinatown, Haight St strip, outer neighborhoods, anything outside SF (Craigslist often labels Mill Valley and Oakland posts as SF areas). Watchlist buildings are the exception.
