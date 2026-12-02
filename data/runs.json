@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-02T21:45:00Z",
+  "approx": false,
+  "title": "Manual refresh (light)",
+  "newCount": 0,
+  "goneCount": 0,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "Second run today, so 3 searches (508 posts, 113 unseen, mostly corporate or out of area), 7 read in full, 1 recheck; no block. Near misses: 2240 North Point #11 top-floor 1BR $5,750 (Dec 5), 720 Presidio Ave #102 2BR/2BA 855 ft\u00b2 with parking $5,995 (now)."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Back: 377 Laidley (Dec 28) and the J.Wavro Marina 1BR off Chestnut (no date). 736 San Jose and 491 Gates reposted again, same dates."
+   },
+   {
+    "n": "Watchlist",
+    "st": "skipped",
+    "d": "Checked this morning."
+   }
+  ],
+  "summary": "Back on the market: 377 Laidley, the Glen Park flat with the big south-facing deck (2BR, 1,150 ft\u00b2, $5,400, Dec 28, showing Sat Dec 5 10am), and the J.Wavro Marina 1BR a quarter block off Chestnut ($5,495, no date). No new in-window listings since this morning."
+ },
+ {
   "at": "2026-12-02T16:30:00Z",
   "approx": false,
   "title": "Manual refresh",
