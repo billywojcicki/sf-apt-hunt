@@ -269,7 +269,7 @@ h3 a:hover{color:var(--accent);background-image:linear-gradient(var(--accent),va
   </div>
   <header class="top">
     <div>
-      <p class="eyebrow">San Francisco · move-in Dec 15 to Feb 1</p>
+      <p class="eyebrow">San Francisco · move-in now to Feb 1, Jan 1 ideal</p>
       <h1>SF Apartment Hunt</h1>
       <p class="crit">1BR or bigger, 600+ ft², laundry in unit or building, $6,000 max. Walkable neighborhoods without much street homelessness: North Beach, Russian Hill, the Marina, Pac Heights and Hayes Valley first, plus about two dozen more. See Neighborhoods for the full list.</p>
     </div>
@@ -282,7 +282,7 @@ h3 a:hover{color:var(--accent);background-image:linear-gradient(var(--accent),va
     <div class="panel bigmap" id="bigmap"></div>
     <div class="panel stats">
       <div class="statgrid">
-        <div class="stat win"><b id="st-win">0</b><span>in your Dec 15 to Feb 1 window</span></div>
+        <div class="stat win"><b id="st-win">0</b><span>move in now to Feb 1</span></div>
         <div class="stat"><b id="st-unk">0</b><span>with no move-in date listed</span></div>
         <div class="stat"><b id="st-sent">0</b><span>contacted</span></div>
         <div class="stat"><b id="st-notes">0</b><span>notes written</span></div>
@@ -292,7 +292,7 @@ h3 a:hover{color:var(--accent);background-image:linear-gradient(var(--accent),va
         <span><i style="background:var(--near)"></i>Just after (Feb 2 to 15)</span>
         <span><i style="background:var(--muted)"></i>Date not listed</span>
       </div>
-      <p class="tip">Tap a pin to jump to its listing. Anything moving in before Dec 15 is left off. "All-in" adds about $200 a month for PG&amp;E and internet.</p>
+      <p class="tip">Tap a pin to jump to its listing. Early starts are fine now; Jan 1 is still the ideal. "All-in" adds about $200 a month for PG&amp;E and internet.</p>
     </div>
   </section>
 
@@ -348,7 +348,7 @@ h3 a:hover{color:var(--accent);background-image:linear-gradient(var(--accent),va
 var HOODS=/*__HOODS__*/;
 var MAPLABELS=/*__LABELS__*/;
 var PROJ=/*__PROJ__*/;
-var UTIL=200, WIN_START="2026-12-15", WIN_END="2027-02-01", LATE_END="2027-02-15";
+var UTIL=200, WIN_START="2026-11-15", WIN_END="2027-02-01", LATE_END="2027-02-15";
 
 var SOURCES=[
   {name:"Craigslist",re:/^Craigslist/i,how:"Search pages plus each posting, filtered by price, beds, size and laundry.",note:"Blocked our browser on Oct 10 after heavy searching. Cleared Oct 11; runs now stay small with gaps between pages."},
@@ -379,7 +379,7 @@ var SKIPPED=[
   ["Prado Group, Grosvenor, Mosser direct sites","No usable listing pages. Grosvenor and Mosser buildings were covered through RentCafe."]
 ];
 var RULES=[
-  ["Move-in before Dec 15","Hidden from the page. They stay in the data in case a landlord will hold a unit."],
+  ["Move-in before mid-November","Hidden from the page. They stay in the data in case a landlord will hold a unit."],
   ["Tenderloin, Civic Center, Mid-Market, 6th St, Tendernob","Left out on location, including Hayes Valley blocks east of Gough near Van Ness and Turk."],
   ["Likely scams","Rent far under market (for example a 1BR under $3,000 in North Beach) or form links on suspiciously cheap units."],
   ["Outside San Francisco","Mill Valley, Oakland and others that Craigslist mislabels as SF neighborhoods."]
@@ -411,7 +411,7 @@ function fit(x){
   if(x.ad<=LATE_END)return "after";
   return "late";
 }
-var FITTXT={in:"In your window",after:"Just after your window",unk:"Not listed, ask",early:"Before Dec 15",late:"After mid-February"};
+var FITTXT={in:"In your window",after:"Just after your window",unk:"Not listed, ask",early:"Before mid-November",late:"After mid-February"};
 function bigDate(x){
   if(has(x,"jan")&&(!x.ad||x.ad<WIN_START))return "Jan 1?";
   if(!x.ad)return /soon/i.test(x.av||"")?"Soon":"Ask";
@@ -626,12 +626,12 @@ function render(){
   groups.innerHTML="";
   var o0=gback.length;
   if(o0)groups.appendChild(section("Back on the market","Places you passed on or that were taken down, now relisted or with a new move-in date",gback,1,false));
-  groups.appendChild(section("In your window","Move-in Dec 15 to Feb 1",gin,o0+1,false));
+  groups.appendChild(section("In your window","Move-in now to Feb 1",gin,o0+1,false));
   if(gafter.length)groups.appendChild(section("Just after","Early February; worth asking if they'll start sooner",gafter,o0+gin.length+1,false));
   var d=section("No move-in date listed","Usually means available now. Ask if they'd hold until mid-December · "+gunk.length,gunk,o0+gin.length+gafter.length+1,true);
   d.id="sec-unk"; d.open=("sec-unk" in wasOpen)?wasOpen["sec-unk"]:true;
   groups.appendChild(d);
-  if(gearly.length){var de=section("Tracked, before your window","Move-in before Dec 15. Kept here because you contacted, passed or noted them · "+gearly.length,gearly,o0+gin.length+gafter.length+gunk.length+1,true);de.id="sec-early";if(wasOpen["sec-early"])de.open=true;groups.appendChild(de)}
+  if(gearly.length){var de=section("Tracked, before your window","Older listings. Kept here because you contacted, passed or noted them · "+gearly.length,gearly,o0+gin.length+gafter.length+gunk.length+1,true);de.id="sec-early";if(wasOpen["sec-early"])de.open=true;groups.appendChild(de)}
   var shown=[].concat(gback,gin,gafter,gunk,gearly).map(function(x,i){return {x:x,n:i+1}});
   drawBigMap(shown);
   var active=L.filter(function(x){return !x.gone&&fit(x)!=="early"});

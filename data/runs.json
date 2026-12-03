@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-03T17:30:00Z",
+  "approx": false,
+  "title": "Manual refresh",
+  "newCount": 12,
+  "goneCount": 0,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (522 posts, 68 unseen), 8 new posts read in full, 8 earlier near misses added now that early move-ins are OK, 6 rechecks; no block. Skipped: The Civic at 101 Polk (Civic Center), a 500 ft\u00b2 Noe 1BR with no laundry, a vague Telegraph Hill sublet."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Nothing came back. Every tracked Craigslist listing is still up."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "ok",
+    "d": "#719 $5,155 (Dec 15), #350 $5,179 (Dec 23), #432 $4,956 (Jan 1). Several 1BRs available now from $4,882."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "Brady #A-417 (Jan 8) came off the list; the rest unchanged."
+   }
+  ],
+  "summary": "New and worth a look: a 1,178 ft\u00b2 2BR/2BA Victorian condo at 640 Steiner by Alamo Square with W/D, deck, garage and AC ($5,995, no date), and a rear 2BR/2BA cottage at 216 Fair Oaks in Noe with W/D ($5,995, Dec 15). Also a 1BR house with yard and garage at 25 Bronte in Bernal ($4,995, Dec 14) and a top-floor 1BR with a Golden Gate view at 1900 Vallejo ($5,295, now). Since early starts are OK now, 8 earlier near misses were added, including a quiet rear 2BR at Bay & Franklin ($5,950, Dec 5) and a 2BR/2BA with parking at 720 Presidio ($5,995, now). Nothing came down."
+ },
+ {
   "at": "2026-12-02T21:45:00Z",
   "approx": false,
   "title": "Manual refresh (light)",
