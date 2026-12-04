@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-04T22:30:00Z",
+  "approx": false,
+  "title": "Manual refresh",
+  "newCount": 8,
+  "goneCount": 5,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (519 posts, 56 not seen before), 12 new posts read, 11 rechecks; no block. The browser lost its saved seen-list, so the repo copy was used. Skipped: 825 Bush 2BR (south edge of Nob Hill by Union Square), a 400 ft\u00b2 Presidio Landmark 1BR, a 466 ft\u00b2 1BR at 2844 Lyon."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Back: 2718 Sutter (top-floor 2BR, $4,500, no date). Gone: the Cow Hollow flat at Filbert and Gough, Steiner and Union, 3201 Washington, 736 San Jose, Sunset Towers."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "blocked",
+    "d": "Access Denied (403). Not retried."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "Chorus #0739 (745 ft\u00b2 1BR, $4,969, Dec 15) is back, plus two new 1BRs over 790 ft\u00b2. Brady and Strata unchanged apart from small price bumps."
+   }
+  ],
+  "summary": "The Cow Hollow flat at Filbert and Gough (you texted Steven) came down, along with Steiner and Union, 3201 Washington, 736 San Jose and Sunset Towers. Back: 2718 Sutter, the top-floor 2BR at $4,500. New: a top-floor Marina 1BR in a 1929 Spanish-style building near the Marina Green ($5,800), a 2BR across from Lafayette Park at 2055 Sacramento #307 (746 ft\u00b2, $5,940, now), 1301 Leavenworth #14 2BR ($5,940, now), 179 Dolores #4 1BR ($4,840, Dec 20), 2185 Hayes #5 1BR ($4,795), 500 Stanyan #306 1BR ($5,320, Dec 7), a top-floor Corona Heights 1BR with views and a carport ($4,375, now) and a 1BR on 25th near Guerrero ($3,600, now). Chorus #0739 is back for Dec 15."
+ },
+ {
   "at": "2026-12-04T01:30:00Z",
   "approx": false,
   "title": "Manual refresh (light)",
