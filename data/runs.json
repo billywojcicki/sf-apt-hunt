@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-04T01:30:00Z",
+  "approx": false,
+  "title": "Manual refresh (light)",
+  "newCount": 7,
+  "goneCount": 2,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "Second run today, so 3 searches (521 posts), 11 new posts read, 4 rechecks; no block. Skipped: 2218 Pine 2BR and 365 Guerrero 2BR (no laundry), a 3BR on 24th Ave (outer Richmond), and a 946 ft\u00b2 loft with rooftop deck at 1800 Bryant (Mission east of Valencia)."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Nothing came back. 2085 Hayes and 640 Steiner came down. 135 Valencia and 491 Gates reposted."
+   },
+   {
+    "n": "Watchlist",
+    "st": "skipped",
+    "d": "Checked this morning."
+   }
+  ],
+  "summary": "2085 Hayes (which you emailed about) and 640 Steiner came down. New: a Cow Hollow 1BR flat with a private deck at 3060 Pierce ($5,195, Jan 4), a 1,100 ft\u00b2 1BR/1.5BA plus study with garage on California near Polk ($4,995, now), a renovated 1BR with W/D at 1530 Leavenworth ($5,000, Dec 15), a 2BR with W/D at 3201 Washington ($4,880), an 805 ft\u00b2 2BR by Alamo Square ($5,840, now), a top-floor 601 ft\u00b2 Marina 1BR with W/D ($5,700, Dec 7) and a 1BR with parking at 150 Dolores ($4,095, now)."
+ },
+ {
   "at": "2026-12-03T17:30:00Z",
   "approx": false,
   "title": "Manual refresh",
