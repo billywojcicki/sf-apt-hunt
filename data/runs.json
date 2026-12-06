@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-06T19:00:00Z",
+  "approx": false,
+  "title": "Manual refresh",
+  "newCount": 9,
+  "goneCount": 6,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (533 posts, 246 not seen before, mostly reposts and big-complex ads), 17 new posts read, 21 rechecks; no block. Skipped: a Noe Valley top-floor 1BR with no laundry, Brick+Timber 1BRs under 600 ft\u00b2 (2844 Lyon, 1840 Clay, 3783 20th St) and a 500 ft\u00b2 1340 Lombard 1BR."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Gone: 377 Laidley, 2055 Sacramento #404, 655 Stockton #202, 1401 Jones #202, Broadway near Gough garden 2BR, the 1,100 ft\u00b2 California-near-Polk 1BR. Reposted: 2240 North Point #11 (now $5,450), 2038 Divisadero #103, 106 Sanchez #2, 845 California #101, 1395 Golden Gate #207. Both contacted Potrero listings and 1900 Vallejo are still up."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "blocked",
+    "d": "Blocked Dec 4 (403); not retried."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "No real change. Chorus #0739 still $4,969 for Dec 15; Brady #A-625 $5,386 for Dec 23; Strata the same."
+   }
+  ],
+  "summary": "New: a top-floor Laurel Heights 2BR, 1,100 ft\u00b2 with 2 parking spots ($5,995, Dec 28), a remodeled 1,100 ft\u00b2 2BR/1.5BA at 3030 Turk with garage ($5,250, now), a 1,200 ft\u00b2 top-floor NoPa unit with W/D on Divisadero ($4,900, Dec 12), a 1,000 ft\u00b2 Marina 1BR near Chestnut with garage ($5,200, now), 1657 North Point #3 ($4,995), a top-floor Taylor-and-Lombard 1BR ($4,895), a 2BR/2BA at 1445 Leavenworth ($4,195), a brand-new Cow Hollow 1BR plus office with W/D ($3,920, Dec 15, verify) and an 11th-floor 2BR at Webster and Geary ($5,650). 2240 North Point #11 dropped to $5,450. Gone: 377 Laidley and five others. Both Potrero listings you contacted are still up."
+ },
+ {
   "at": "2026-12-04T22:30:00Z",
   "approx": false,
   "title": "Manual refresh",
