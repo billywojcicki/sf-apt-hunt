@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-07T20:30:00Z",
+  "approx": false,
+  "title": "Manual refresh",
+  "newCount": 10,
+  "goneCount": 3,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (508 posts, 141 not seen before, mostly reposts and big-complex ads), 16 new posts read, 18 rechecks; no block. Skipped: 23rd and York 2BR (east Mission, 9-month lease), a 560 ft\u00b2 Bush and Laguna 1BR, NoPa and Mission 1BRs with no laundry, and a few too-cheap posts that look like scams ($2,000 to $2,800)."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Back: 736 San Jose (3BR, $5,995, Dec 18). Gone: 25 Bronte, 1445 Leavenworth, 3740 25th St. Reposted: 1234 Grove, 2718 Sutter, the Fillmore and Chestnut Marina 1BR, 491 Gates, 1660 Bay #301. Both contacted Potrero listings and 1900 Vallejo are still up."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "blocked",
+    "d": "Blocked Dec 4 (403); not retried."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "Chorus #0739 down to $4,884 (Dec 15) and a new 683 ft\u00b2 1BR #0945 at $4,663 (Dec 29). Brady about $50 cheaper, #A-625 now $5,336. Strata unchanged."
+   }
+  ],
+  "summary": "New: a 1,200 ft\u00b2 Potrero Hill flat with W/D ($6,000, Dec 13), a remodeled 800 ft\u00b2 2BR at 1255 Page with balcony and garage ($5,750, now), 1408 California #409 with W/D, quiet back unit ($4,295), 1472 Filbert #602 top floor with W/D ($4,980), 2110 Market #305 with W/D ($4,895), 2425 Buchanan #201 in Pac Heights ($5,495), 2242 Polk #403 ($4,995), a Corona Heights 1BR plus office condo ($4,495), 928 Fulton 1BR/2BA ($4,795) and a SoMa 1BR loft with garage ($4,295). Back: 736 San Jose. Gone: 25 Bronte, 1445 Leavenworth, 3740 25th St. Chorus #0739 down to $4,884."
+ },
+ {
   "at": "2026-12-06T19:00:00Z",
   "approx": false,
   "title": "Manual refresh",
