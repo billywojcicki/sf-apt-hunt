@@ -3335,6 +3335,35 @@
   "id": "610-clipper-st-18"
  },
  {
+  "a": "621 17th Ave",
+  "h": "Central Richmond (near Golden Gate Park)",
+  "t": 2,
+  "bd": 2,
+  "ba": 1,
+  "sf": 1600,
+  "r": 5650,
+  "l": "unit",
+  "p": "Ask (not stated)",
+  "pk": false,
+  "av": "Dec 14",
+  "ad": "2026-12-14",
+  "src": "Zillow (owner: Sarvesh)",
+  "u": "https://www.zillow.com/homedetails/621-17th-Ave-San-Francisco-CA-94121/2061023995_zpid/",
+  "img": null,
+  "lat": 37.7756,
+  "lng": -122.476,
+  "mh": "Inner Richmond",
+  "posted": "2026-12-05",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "gone": false,
+  "f": [
+   "verify"
+  ],
+  "n": "Spacious 2BR flat, about 1,600 ft\u00b2, two blocks from Golden Gate Park. Split bath with tub and separate shower, bay windows, fireplace, formal dining room plus a breakfast room, updated kitchen with dishwasher, washer/dryer in unit, storage room, central forced-air heat. Tenant pays all utilities, deposit one month, 12-month lease, rent controlled. Currently occupied; showings by appointment. Owner Sarvesh, (619) 558-5520. A Craigslist post of what looks like the same flat at $3,650 is likely a scam.",
+  "id": "621-17th-ave"
+ },
+ {
   "a": "636 Lyon St #A",
   "ad": "2026-12-16",
   "av": "Dec 16",

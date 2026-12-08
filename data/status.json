@@ -207,6 +207,19 @@
   "sentOn": "2026-10-12",
   "want": false
  },
+ "621-17th-ave": {
+  "notes": [
+   {
+    "d": "2026-12-07",
+    "t": "Sent inquiry via Zillow and offered $100/mo over asking. Asked: parking, AC, upper or lower flat and unit count, photos/video/floor plan. Following up by text."
+   }
+  ],
+  "pass": false,
+  "passOn": "",
+  "sent": true,
+  "sentOn": "2026-12-07",
+  "want": false
+ },
  "655-stockton-st-202": {
   "notes": [
    {
