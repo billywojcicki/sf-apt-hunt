@@ -391,6 +391,35 @@
   "id": "135-willard-north-st-3"
  },
  {
+  "a": "1365 Scott St #5 (3rd floor)",
+  "h": "Western Addition / Lower Pac Heights edge",
+  "t": 1,
+  "bd": 2,
+  "ba": 1.5,
+  "sf": 1060,
+  "r": 5450,
+  "l": "bldg",
+  "p": "1 garage spot, included",
+  "pk": true,
+  "av": "Now",
+  "ad": "2026-12-07",
+  "src": "Zillow (owner: June L)",
+  "u": "https://www.zillow.com/homedetails/1365-Scott-St-APT-5-San-Francisco-CA-94115/2141710650_zpid/",
+  "img": null,
+  "lat": 37.7834,
+  "lng": -122.4381,
+  "mh": "Western Addition",
+  "posted": "2026-12-05",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "gone": false,
+  "f": [
+   "verify"
+  ],
+  "n": "Third-floor 2BR/1.5BA condo, about 1,060 ft\u00b2, a block from the 38 Geary. Updated kitchen with new appliances and dishwasher, three hall closets, a storage unit and one garage spot included, bike storage, laundry room on site. Water and garbage included; tenant pays PG&E. Renters insurance required, no pets, 1-year lease. Owner June L, (929) 442-2954.",
+  "id": "1365-scott-st-5"
+ },
+ {
   "a": "1390 Jackson St #201",
   "ad": "2026-10-01",
   "av": "Oct 1",

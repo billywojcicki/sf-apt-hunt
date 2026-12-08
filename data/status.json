@@ -12,6 +12,19 @@
   "sentOn": "",
   "want": false
  },
+ "1365-scott-st-5": {
+  "notes": [
+   {
+    "d": "2026-12-07",
+    "t": "Sent inquiry via Zillow and followed up by text. Asked: AC, deposit, photos/video/floor plan. Said we can move in this month and tour any day this week."
+   }
+  ],
+  "pass": false,
+  "passOn": "",
+  "sent": true,
+  "sentOn": "2026-12-07",
+  "want": false
+ },
  "1395-golden-gate-ave-204": {
   "notes": [
    {
