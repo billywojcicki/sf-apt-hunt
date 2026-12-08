@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-08T22:00:00Z",
+  "approx": false,
+  "title": "Manual refresh",
+  "newCount": 9,
+  "goneCount": 6,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (487 posts, 162 not seen before, mostly reposts and big-complex ads), 17 new posts read, 18 rechecks; no block. Skipped as likely scams (well under market): 2595 Clay 903 ft\u00b2 1BR at $3,200, 500 Masonic two-level condo at $3,900, Gramercy Towers 1BR at $3,576, and $2,000 to $2,400 1BRs. Also skipped: 985 Shotwell (east Mission) and 1BRs under 600 ft\u00b2 at 1260 Broadway, 3875 18th St and 1405 Franklin."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Gone: the brand-new Cow Hollow 1BR plus office, 736 San Jose (again), 500 Stanyan #306, 9 Jennifer Pl, 135 Valencia, the California near Polk J.Wavro 2BR. Reposted: 491 Gates, 2038 Divisadero, 1234 Grove, 2055 Sacramento #307, 179 Dolores, 845 California, 1301 Leavenworth #14 (now $5,740). Potrero tri-level loft, Potrero North 2BA and 1900 Vallejo still up."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "blocked",
+    "d": "Blocked Dec 4 (403); not retried."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "Strata down about $80 (#330 now $5,220). Chorus unchanged (#0739 $4,884 Dec 15). Brady about flat (#A-625 $5,331)."
+   }
+  ],
+  "summary": "New: 1915 California #202, a Pac Heights 2BR/2BA with garage included ($5,995, now), 450 Hayes #3K, a 2016 condo 1BR with W/D ($4,350, Jan 20), 438 Fell upper unit 2BR, 1,200 ft\u00b2 with W/D ($4,300, Jan 1, verify), 1360 Lombard #203 885 ft\u00b2 1BR with W/D ($5,895, Dec 18), 2200 Leavenworth #102 with W/D ($5,095), 700 Presidio #308 ($4,000), 350 Gough #14 top-floor corner ($3,995), a Hyde and Clay 1BR/1.5BA ($5,000) and 1897 Jackson #2 2BR ($4,095). Gone: the new Cow Hollow 1BR, 736 San Jose, 500 Stanyan and three others. 1301 Leavenworth #14 dropped to $5,740; Strata down about $80."
+ },
+ {
   "at": "2026-12-07T20:30:00Z",
   "approx": false,
   "title": "Manual refresh",
