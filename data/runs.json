@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-09T21:00:00Z",
+  "approx": false,
+  "title": "Manual refresh",
+  "newCount": 5,
+  "goneCount": 1,
+  "sources": [
+   {
+    "n": "Craigslist",
+    "st": "ok",
+    "d": "8 searches (519 posts, 145 not seen before, mostly reposts and big-complex ads), 13 new posts read, 16 rechecks; no block. Skipped as likely scams (well under market): 1243 Grove 2BR/2BA at $3,500, an 880 ft\u00b2 Ashbury Heights 1BR with garage at $3,200, and $2,100 to $2,500 1BRs. Also skipped: 535 Taylor (south of Bush), 1BRs under 600 ft\u00b2 at 1474 Sacramento and 665 Pine, and reposts of 2200 Leavenworth #102 and 1360 Lombard #203 (the repost says 830 ft\u00b2, not 885)."
+   },
+   {
+    "n": "Comeback check",
+    "st": "ok",
+    "d": "Gone: 1897 Jackson #2. Price cuts: 928 Fulton #103 to $4,495, 1 Mallorca #302 to $5,075, the Fillmore and Chestnut Marina 1BR to $5,295. Reposted: 2718 Sutter, Washington and Polk 2BR, Bay and Franklin 2BR, NorthPoint Vistas #522, Potrero tri-level loft. Potrero North 2BA, 1900 Vallejo and 2425 Buchanan still up."
+   },
+   {
+    "n": "Channel Mission Bay (Apartments.com)",
+    "st": "blocked",
+    "d": "Blocked Dec 4 (403); not retried."
+   },
+   {
+    "n": "The Brady, Chorus, Strata (SightMap)",
+    "st": "ok",
+    "d": "No real change. Chorus #0739 $4,884 (Dec 15), Brady #A-625 $5,367 (Dec 23), Strata #330 $5,220 (Dec 19)."
+   }
+  ],
+  "summary": "New: a 3BR Bernal house off Cortland with yard and garage ($5,000, Feb 1), a rear cottage 1BR at 458 Day St in Noe (open viewing Fri Dec 11 2pm, $3,995, Jan 1), 1585 Beach #202 Marina 1BR with dining area ($5,595, now), 692 San Jose #6 2BR with W/D ($4,595, now), and a top-floor Potrero 1BR with views ($3,850, Jan 1). Price cuts: 928 Fulton to $4,495, 1 Mallorca #302 to $5,075, Fillmore and Chestnut Marina 1BR to $5,295. Gone: 1897 Jackson."
+ },
+ {
   "at": "2026-12-08T22:00:00Z",
   "approx": false,
   "title": "Manual refresh",
